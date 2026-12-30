@@ -64,6 +64,9 @@ This project has three kinds of reader. Start with the doc that matches you.
   Read [docs/HARDWARE.md](docs/HARDWARE.md): the bill of materials, the KiCad
   boards, fabrication, and assembly. It links on to the install guide once the
   boards are ready.
+  To trace one audio channel, match [J5 on the flex](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fcajunpanda%2Fgameboy-hifi-audio%2Fblob%2Fmain%2Fhardware%2Fagb%2Fagb-hifi-audio-fpc%2Fagb-hifi-audio-fpc.kicad_pcb&view=pcb) to [FPC1 on the main board](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fcajunpanda%2Fgameboy-hifi-audio%2Fblob%2Fmain%2Fhardware%2Fagb%2Fagb-hifi-audio-pcb%2Fagb-hifi-audio-pcb.kicad_pcb&view=pcb).
+  On both ends, the right channel uses pins 1 (`RIN`) and 4 (`ROUT`), and the
+  left uses pins 2 (`LIN`) and 5 (`LOUT`).
 
 - **You want to change the firmware.**
   Read [docs/FIRMWARE.md](docs/FIRMWARE.md): the toolchain, build and flash,
