@@ -65,6 +65,8 @@ This project has three kinds of reader. Start with the doc that matches you.
   boards, fabrication, and assembly. It links on to the install guide once the
   boards are ready.
 
+  ECAD Forge · [AGB flex schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fcajunpanda%2Fgameboy-hifi-audio%2Fblob%2Fmain%2Fhardware%2Fagb%2Fagb-hifi-audio-fpc%2Fagb-hifi-audio-fpc.kicad_sch&view=schematic) · [AGB flex PCB](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fcajunpanda%2Fgameboy-hifi-audio%2Fblob%2Fmain%2Fhardware%2Fagb%2Fagb-hifi-audio-fpc%2Fagb-hifi-audio-fpc.kicad_pcb&view=pcb) · [AGB main board schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fcajunpanda%2Fgameboy-hifi-audio%2Fblob%2Fmain%2Fhardware%2Fagb%2Fagb-hifi-audio-pcb%2Fagb-hifi-audio-pcb.kicad_sch&view=schematic) · [AGB main board PCB](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fcajunpanda%2Fgameboy-hifi-audio%2Fblob%2Fmain%2Fhardware%2Fagb%2Fagb-hifi-audio-pcb%2Fagb-hifi-audio-pcb.kicad_pcb&view=pcb)
+
 - **You want to change the firmware.**
   Read [docs/FIRMWARE.md](docs/FIRMWARE.md): the toolchain, build and flash,
   the architecture, the config options, and how the control surfaces work.
